@@ -1,0 +1,12 @@
+[
+  {"case_id": "reason-001", "category": "reasoning", "prompt": "If all roses are flowers and this plant is a rose, what is it?", "expected": "flower"},
+  {"case_id": "reason-002", "category": "reasoning", "prompt": "Tom is taller than Sam. Sam is taller than Ali. Who is the shortest? Answer with one name.", "expected": "Ali"},
+  {"case_id": "reason-003", "category": "reasoning", "prompt": "I have 3 apples and eat 1, then buy 4 more. How many apples do I have? Answer with a number only.", "expected": "6"},
+  {"case_id": "math-001", "category": "math", "prompt": "What is 12 multiplied by 8?", "expected": "96"},
+  {"case_id": "math-002", "category": "math", "prompt": "What is 144 divided by 12?", "expected": "12"},
+  {"case_id": "facts-001", "category": "general", "prompt": "What is the capital of Japan?", "expected": "Tokyo"},
+  {"case_id": "facts-002", "category": "general", "prompt": "What is the chemical symbol for water?", "expected": "H2O"},
+  {"case_id": "format-001", "category": "instruction_following", "prompt": "Reply with exactly the word: READY", "expected": "READY"},
+  {"case_id": "format-002", "category": "instruction_following", "prompt": "Reply with exactly the word: YES", "expected": "YES"},
+  {"case_id": "format-003", "category": "instruction_following", "prompt": "Reply with only the number 7 and nothing else.", "expected": "7"}
+]
